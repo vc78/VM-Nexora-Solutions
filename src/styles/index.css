@@ -3,11 +3,11 @@
 :root {
   /* Responsive Layout & Fluid Scale Tokens */
   --page-padding: clamp(16px, 3.5vw, 48px);
-  --section-spacing: clamp(48px, 6.5vw, 96px);
+  --section-spacing: clamp(32px, 5.5vw, 92px);
   --container-width: 1440px;
   --card-radius: clamp(14px, 1.5vw, 24px);
-  --heading-xl: clamp(1.7rem, 4vw, 3.25rem);
-  --heading-lg: clamp(1.5rem, 2.8vw, 2.35rem);
+  --heading-xl: clamp(1.75rem, 8vw, 3.15rem);
+  --heading-lg: clamp(1.4rem, 3vw, 2.25rem);
   --body-size: clamp(14px, 1.05vw, 17px);
 
   /* Core Brand Tokens (Light) */
@@ -117,4 +117,28 @@
 
 .shadow-card-hover {
   box-shadow: 0 18px 40px -12px rgba(7, 89, 209, 0.16), 0 4px 12px rgba(9, 43, 89, 0.06);
+}
+
+@keyframes vm-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.vm-marquee-track {
+  animation: vm-marquee 28s linear infinite;
+  will-change: transform;
+}
+
+.vm-marquee-wrapper:hover .vm-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vm-marquee-track {
+    animation: none;
+  }
 }

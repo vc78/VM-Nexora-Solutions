@@ -37,30 +37,30 @@ export function PricingPage() {
       />
 
       {/* Exclusive Academic Project Packages */}
-      <section className="py-14 sm:py-20">
+      <section className="py-8 sm:py-14 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ScrollReveal className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DCE8F7] bg-[#F1F7FF] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0759D1]">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DCE8F7] bg-[#F1F7FF] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0759D1] sm:px-3.5 sm:text-xs">
               <GraduationCap className="h-3.5 w-3.5" />
               <span>Academic Project Development Only</span>
             </span>
-            <h2 className="mt-3 text-3xl font-bold text-[#092B59]">
+            <h2 className="mt-2.5 text-[clamp(1.35rem,5.5vw,1.875rem)] font-bold text-[#092B59] sm:mt-3">
               Final-Year Academic Project Packages
             </h2>
-            <p className="mt-2 text-sm text-[#60738D] sm:text-base">
+            <p className="mt-1.5 text-xs text-[#60738D] sm:mt-2 sm:text-base">
               The ₹9,999/- and ₹14,999/- packages below are dedicated exclusively to B.Tech, M.Tech, MCA, and academic student projects.
             </p>
           </ScrollReveal>
 
-          <StaggerGrid className="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-8 md:grid-cols-2">
+          <StaggerGrid className="mx-auto mt-6 grid max-w-5xl grid-cols-1 gap-4 sm:mt-10 sm:gap-8 md:grid-cols-2">
             {PRICING_PACKAGES.map((pkg) => (
               <PricingCard key={pkg.id} pkg={pkg} />
             ))}
           </StaggerGrid>
 
           {/* Animated Feature Comparison Toggle */}
-          <ScrollReveal className="mx-auto mt-12 max-w-5xl">
-            <div className="rounded-3xl border border-[#DCE8F7] bg-white p-6 shadow-card sm:p-8">
+          <ScrollReveal className="mx-auto mt-8 max-w-5xl sm:mt-12">
+            <div className="rounded-2xl border border-[#DCE8F7] bg-white p-4 shadow-card sm:rounded-3xl sm:p-8">
               <div className="flex flex-col justify-between gap-4 border-b border-[#DCE8F7] pb-5 sm:flex-row sm:items-center">
                 <div>
                   <h3 className="text-xl font-bold text-[#092B59]">
@@ -204,42 +204,44 @@ export function PricingPage() {
       </section>
 
       {/* Commercial & Custom Quote Services */}
-      <section className="border-t border-[#DCE8F7] bg-[#F1F7FF]/50 py-14 sm:py-20">
+      <section className="border-t border-[#DCE8F7] bg-[#F1F7FF]/50 py-8 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ScrollReveal className="mx-auto max-w-3xl text-center">
-            <span className="inline-block rounded-full border border-[#DCE8F7] bg-white px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0759D1]">
+            <span className="inline-block rounded-full border border-[#DCE8F7] bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0759D1] sm:px-3.5 sm:text-xs">
               Business, Startup &amp; Enterprise Solutions
             </span>
-            <h2 className="mt-3 text-3xl font-bold text-[#092B59]">
+            <h2 className="mt-2.5 text-[clamp(1.35rem,5.5vw,1.875rem)] font-bold text-[#092B59] sm:mt-3">
               Custom-Quoted Digital Solutions
             </h2>
-            <p className="mt-2 text-sm text-[#60738D] sm:text-base">
+            <p className="mt-1.5 text-xs text-[#60738D] sm:mt-2 sm:text-base">
               Every commercial build varies by feature depth, integrations, and scale—request a tailored quote after a free consultation.
             </p>
           </ScrollReveal>
 
-          <div className="mx-auto mt-10 grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mx-auto mt-6 grid max-w-6xl grid-cols-1 gap-3 sm:mt-10 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
             {commercialServices.map((service) => (
               <div
                 key={service.id}
-                className="flex flex-col justify-between rounded-2xl border border-[#DCE8F7] bg-white p-6 shadow-card"
+                className="flex flex-col justify-between rounded-2xl border border-[#DCE8F7] bg-white p-4 shadow-card sm:p-6"
               >
                 <div>
-                  <span className="font-mono text-xs font-bold text-[#2684FF]">
-                    DIVISION {service.letter}
-                  </span>
-                  <h3 className="mt-2 text-lg font-bold text-[#092B59]">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-[11px] font-bold text-[#2684FF] sm:text-xs">
+                      DIVISION {service.letter}
+                    </span>
+                    <span className="rounded-md border border-[#DCE8F7] bg-[#F1F7FF] px-2 py-0.5 text-[11px] font-bold text-[#0759D1]">
+                      Custom Quote
+                    </span>
+                  </div>
+                  <h3 className="mt-1.5 text-base font-bold text-[#092B59] sm:mt-2 sm:text-lg">
                     {service.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#60738D]">
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#60738D] sm:mt-2 sm:line-clamp-none sm:text-sm">
                     {service.description}
                   </p>
-                  <div className="mt-4 inline-block rounded-lg border border-[#DCE8F7] bg-[#F1F7FF] px-3 py-1.5 text-xs font-bold text-[#0759D1]">
-                    Request a Custom Quote
-                  </div>
                 </div>
 
-                <div className="mt-6 border-t border-[#DCE8F7] pt-4">
+                <div className="mt-3.5 border-t border-[#DCE8F7] pt-3 sm:mt-6 sm:pt-4">
                   <Button
                     to={`/contact?service=${encodeURIComponent(service.title)}`}
                     variant="outline"

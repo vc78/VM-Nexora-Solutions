@@ -186,22 +186,22 @@ export function EnquiryForm() {
     'mt-1.5 w-full rounded-xl border bg-white px-4 py-2.5 text-sm text-[#102A50] placeholder:text-[#60738D]/70 transition-all duration-200 focus:border-[#0759D1] focus:outline-none focus:ring-4 focus:ring-[#0759D1]/12 focus:shadow-[0_4px_16px_-4px_rgba(7,89,209,0.18)]';
 
   return (
-    <div className="rounded-3xl border border-[#DCE8F7] bg-white p-6 shadow-card sm:p-8">
-      <div className="border-b border-[#DCE8F7] pb-5">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F1F7FF] px-3 py-1 text-xs font-semibold text-[#0759D1]">
+    <div className="rounded-2xl border border-[#DCE8F7] bg-white p-4 shadow-card sm:rounded-3xl sm:p-8">
+      <div className="border-b border-[#DCE8F7] pb-4 sm:pb-5">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F1F7FF] px-3 py-1 text-[11px] font-semibold text-[#0759D1] sm:text-xs">
           <MessageCircle className="h-3.5 w-3.5" />
           <span>WhatsApp Consultation &amp; Quote Dispatch</span>
         </span>
-        <h2 className="mt-3 text-2xl font-bold text-[#092B59]">
+        <h2 className="mt-2.5 text-lg font-bold text-[#092B59] sm:mt-3 sm:text-2xl">
           Get a Free Consultation or Project Quote
         </h2>
-        <p className="mt-1.5 text-sm text-[#60738D]">
-          Complete this form to format your project brief and send it directly via WhatsApp to our Hyderabad technical team.
+        <p className="mt-1 text-xs text-[#60738D] sm:mt-1.5 sm:text-sm">
+          Complete this form to prepare your project brief and send via WhatsApp.
         </p>
       </div>
 
-      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-6 space-y-5">
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-4 space-y-3.5 sm:mt-6 sm:space-y-5">
+        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-5">
           {/* Name */}
           <div>
             <label htmlFor="name" className="block text-sm font-semibold text-[#092B59]">
@@ -239,6 +239,8 @@ export function EnquiryForm() {
             <input
               id="phone"
               type="tel"
+              inputMode="tel"
+              autoComplete="tel"
               placeholder="e.g., 9876543210"
               {...register('phone')}
               className={cn(
@@ -263,6 +265,8 @@ export function EnquiryForm() {
             <input
               id="email"
               type="email"
+              inputMode="email"
+              autoComplete="email"
               placeholder="e.g., name@company.com"
               {...register('email')}
               className={cn(
@@ -379,8 +383,8 @@ export function EnquiryForm() {
           </label>
           <textarea
             id="projectDescription"
-            rows={4}
-            placeholder="Describe what you want to build—e-commerce store, business website, AI chatbot/RAG system, mobile app, digital marketing goals, or academic project requirements..."
+            rows={3}
+            placeholder="Briefly describe your website, e-commerce store, AI chatbot, mobile app, or academic project..."
             {...register('projectDescription')}
             className={cn(
               inputBaseClass,

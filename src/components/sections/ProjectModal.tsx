@@ -44,18 +44,18 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.22 }}
           onClick={onClose}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#092B59]/55 p-4 backdrop-blur-sm sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#092B59]/55 p-0 backdrop-blur-sm sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-labelledby="project-modal-title"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 16 }}
+            initial={{ opacity: 0, scale: 0.96, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 12 }}
-            transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+            exit={{ opacity: 0, scale: 0.96, y: 10 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[90dvh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-[#DCE8F7] bg-white shadow-2xl"
+            className="relative h-[100dvh] w-full max-w-3xl overflow-y-auto rounded-none border border-[#DCE8F7] bg-white shadow-2xl sm:h-auto sm:max-h-[90dvh] sm:rounded-3xl"
           >
             {/* Header Image */}
             <div className="relative aspect-[16/8.5] w-full overflow-hidden border-b border-[#DCE8F7] bg-[#F1F7FF]">
@@ -140,10 +140,13 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 
               <div>
                 <h3 className="text-sm font-bold uppercase tracking-wider text-[#0759D1]">
-                  Case Study Overview
+                  Overview &amp; Problem-to-Solution Fit
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#102A50] sm:text-base">
                   {project.description}
+                </p>
+                <p className="mt-2 text-xs leading-relaxed text-[#60738D] sm:text-sm">
+                  Engineered for <strong>{project.targetAudience}</strong> to address usability, workflow clarity, and scalable product presentation across desktop and mobile devices.
                 </p>
               </div>
 

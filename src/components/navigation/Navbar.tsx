@@ -482,18 +482,18 @@ export function Navbar() {
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="fixed top-0 right-0 bottom-0 flex w-full max-w-sm flex-col bg-white shadow-2xl"
+              className="fixed top-0 right-0 bottom-0 flex h-[100dvh] max-h-[100dvh] w-full max-w-sm flex-col bg-white shadow-2xl"
               aria-label="Mobile navigation"
             >
-              <div className="flex items-center justify-between border-b border-[#DCE8F7] px-5 py-4">
+              <div className="flex shrink-0 items-center justify-between border-b border-[#DCE8F7] px-4 py-3 sm:px-5 sm:py-4">
                 <BrandLogo size="sm" onClick={() => setMobileOpen(false)} />
                 <button
                   type="button"
                   onClick={() => setMobileOpen(false)}
-                  className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#DCE8F7] bg-[#F1F7FF] text-[#092B59] cursor-pointer"
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#DCE8F7] bg-[#F1F7FF] text-[#092B59] cursor-pointer"
                   aria-label="Close mobile drawer"
                 >
-                  <X className="h-4 w-4" />
+                  <X className="h-5 w-5" />
                 </button>
               </div>
 

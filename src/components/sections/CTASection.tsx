@@ -13,38 +13,38 @@ export function CTASection({
 }: CTASectionProps) {
 
   return (
-    <section className="py-16 sm:py-20">
+    <section className="py-8 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#092B59] via-[#0759D1] to-[#2684FF] px-6 py-12 text-white shadow-xl sm:px-12 sm:py-16">
+          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#092B59] via-[#0759D1] to-[#2684FF] px-5 py-7 text-white shadow-xl sm:rounded-3xl sm:px-12 sm:py-14">
             <div
-              className="pointer-events-none absolute -top-20 -right-20 h-64 w-64 rounded-full bg-white/10 blur-2xl"
+              className="pointer-events-none absolute -top-20 -right-20 hidden h-64 w-64 rounded-full bg-white/10 blur-2xl sm:block"
               aria-hidden="true"
             />
             <div
-              className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#2684FF]/30 blur-2xl"
+              className="pointer-events-none absolute -bottom-24 -left-16 hidden h-64 w-64 rounded-full bg-[#2684FF]/30 blur-2xl sm:block"
               aria-hidden="true"
             />
 
-            <div className="relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+            <div className="relative flex flex-col items-start justify-between gap-5 sm:gap-8 lg:flex-row lg:items-center">
               <div className="max-w-2xl">
-                <span className="inline-block rounded-full border border-white/25 bg-white/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#DCE8F7]">
+                <span className="inline-block rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#DCE8F7] sm:px-3.5 sm:text-xs">
                   VM Nexora Solutions • Hyderabad
                 </span>
-                <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                <h2 className="mt-3 text-[clamp(1.35rem,5.5vw,2.25rem)] font-extrabold tracking-tight text-white sm:mt-4">
                   {title}
                 </h2>
-                <p className="mt-3 text-base leading-relaxed text-[#DCE8F7] sm:text-lg">
+                <p className="mt-2 text-sm leading-relaxed text-[#DCE8F7] sm:mt-3 sm:text-lg">
                   {description}
                 </p>
               </div>
 
-              <div className="flex flex-col gap-3 sm:flex-row">
+              <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:gap-3">
                 <Button
                   to="/get-a-quote"
                   variant="outline"
                   size="lg"
-                  className="border-white bg-white text-[#092B59] hover:bg-[#F1F7FF]"
+                  className="w-full border-white bg-white text-[#092B59] hover:bg-[#F1F7FF] sm:w-auto"
                   rightIcon={<ArrowRight className="h-4 w-4" />}
                 >
                   Get a Quote
@@ -52,7 +52,7 @@ export function CTASection({
                 <Button
                   to="/book-consultation"
                   size="lg"
-                  className="border border-white/30 bg-white/10 text-white shadow-none hover:bg-white/20"
+                  className="w-full border border-white/30 bg-white/10 text-white shadow-none hover:bg-white/20 sm:w-auto"
                   leftIcon={<MessageCircle className="h-4 w-4" />}
                 >
                   Book Consultation
